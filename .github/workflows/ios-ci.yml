@@ -1,0 +1,94 @@
+name: iOS CI
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "CampVibe/**"
+      - "CampVibe.xcodeproj/**"
+      - ".github/workflows/ios-ci.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "CampVibe/**"
+      - "CampVibe.xcodeproj/**"
+      - ".github/workflows/ios-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: Build And Test CampVibe
+    runs-on: macos-26
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build app for iOS Simulator
+        run: |
+          xcodebuild \
+            -project CampVibe.xcodeproj \
+            -scheme CampVibe \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            clean build
+
+      - name: Find an available iPhone simulator
+        id: simulator
+        run: |
+          SIMULATOR_ID=$(python3 - <<'PY'
+          import json
+          import subprocess
+
+          payload = json.loads(
+              subprocess.check_output(
+                  ["xcrun", "simctl", "list", "devices", "available", "-j"],
+                  text=True,
+              )
+          )
+
+          preferred_runtime = None
+          for runtime_name in sorted(payload["devices"], reverse=True):
+              if "iOS" in runtime_name:
+                  preferred_runtime = runtime_name
+                  break
+
+          if preferred_runtime is None:
+              raise SystemExit("No iOS runtime found.")
+
+          phones = [
+              device for device in payload["devices"][preferred_runtime]
+              if device.get("isAvailable") and device["name"].startswith("iPhone")
+          ]
+
+          if not phones:
+              raise SystemExit(f"No available iPhone simulators found in {preferred_runtime}.")
+
+          print(phones[0]["udid"])
+          PY
+          )
+          echo "destination=id=$SIMULATOR_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Run unit tests
+        run: |
+          xcodebuild \
+            -project CampVibe.xcodeproj \
+            -scheme CampVibe \
+            -configuration Debug \
+            -destination '${{ steps.simulator.outputs.destination }}' \
+            CODE_SIGNING_ALLOWED=NO \
+            test

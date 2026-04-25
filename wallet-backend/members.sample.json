@@ -1,0 +1,31 @@
+{
+  "members": [
+    {
+      "campCode": "WILLOW123",
+      "memberNumber": "WILLOW123-431982",
+      "name": "Josh Admin",
+      "campgroundName": "Willow Creek Campground",
+      "siteNumber": "123",
+      "badge": "Over 21",
+      "emailAddress": "josh@willowcreekcamp.com"
+    },
+    {
+      "campCode": "WILLOW123",
+      "memberNumber": "WILLOW123-902144",
+      "name": "Jeff Ranger",
+      "campgroundName": "Willow Creek Campground",
+      "siteNumber": "130",
+      "badge": "Over 21",
+      "emailAddress": "jeff@willowcreekcamp.com"
+    },
+    {
+      "campCode": "PINE456",
+      "memberNumber": "PINE456-781223",
+      "name": "Jordan Host",
+      "campgroundName": "Pine Ridge Resort",
+      "siteNumber": "88",
+      "badge": "Over 21",
+      "emailAddress": "jordan@pineridge.com"
+    }
+  ]
+}

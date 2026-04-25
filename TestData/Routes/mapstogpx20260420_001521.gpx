@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" creator="mapstogpx.com" version="1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd">
+  <metadata>
+    <link href="http://www.mapstogpx.com">
+      <text>Sverrir Sigmundarson</text>
+    </link>
+    <!--desc>Powered by Google, ©2026 Google</desc-->
+    <!--copyright author="Google Inc">
+    	<year>2026</year>
+    	<license>https://developers.google.com/maps/terms</license>
+    </copyright-->
+    <!--url>https://www.google.co.uk/maps/dir/42.4306894,-84.3241403/42.430871,-84.3245222/@42.4306062,-84.3244032,365m/data=!3m1!1e3!4m5!4m4!1m0!1m1!4e1!3e2?entry=ttu&g_ep=EgoyMDI2MDQxNS4wIKXMDSoASAFQAw==&hl=en</url-->
+    <time>2026-04-19T17:15:21Z</time>
+  </metadata>
+<trk>
+  <name>Stockbridge to 42.4308710</name>
+  <number>1</number>
+  <trkseg>
+  <trkpt lat="42.4307615" lon="-84.3217186">
+    <name>TP001</name>
+  </trkpt>
+  <trkpt lat="42.43091" lon="-84.32173">
+    <name>TP002</name>
+  </trkpt>
+  <trkpt lat="42.43101" lon="-84.32174">
+    <name>TP003</name>
+  </trkpt>
+  <trkpt lat="42.4310146" lon="-84.3217364">
+    <name>TP004</name>
+  </trkpt>
+  <trkpt lat="42.4310146" lon="-84.3217364">
+    <name>TP005</name>
+  </trkpt>
+  <trkpt lat="42.4310146" lon="-84.3217364">
+    <name>TP006</name>
+  </trkpt>
+  </trkseg>
+</trk>
+</gpx>

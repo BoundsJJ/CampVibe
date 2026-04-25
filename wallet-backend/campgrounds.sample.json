@@ -1,0 +1,32 @@
+{
+  "campgrounds": [
+    {
+      "campCode": "WILLOW123",
+      "name": "Willow Creek Campground",
+      "campgroundType": "private-members-only",
+      "license": {
+        "status": "active",
+        "tier": "Growth",
+        "interval": "Annual",
+        "renewalDate": "2027-01-10",
+        "trialEndsAt": "",
+        "seatLimit": 400,
+        "billingPortalURL": "https://billing.campvibe.app/portal/WILLOW123"
+      }
+    },
+    {
+      "campCode": "PINE456",
+      "name": "Pine Ridge Resort",
+      "campgroundType": "public",
+      "license": {
+        "status": "active",
+        "tier": "Starter",
+        "interval": "Monthly",
+        "renewalDate": "2026-05-12",
+        "trialEndsAt": "",
+        "seatLimit": 150,
+        "billingPortalURL": "https://billing.campvibe.app/portal/PINE456"
+      }
+    }
+  ]
+}

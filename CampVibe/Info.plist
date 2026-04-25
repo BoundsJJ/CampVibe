@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>CampVibe uses your camera to scan package tracking barcodes and help staff log deliveries faster.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>CampVibe uses your calendar to add campground events and keep your event RSVP in sync when you choose calendar access.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>CampVibe uses your calendar to add campground events and keep your event RSVP in sync when you choose calendar access.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>CampVibe uses your location to show your live position on the campground map and to help staff place sites and public locations.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>CampVibe saves photos and videos to your photo library when you choose to keep media from chats, posts, events, or packages.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>CampVibe accesses your photo library so you can attach photos and videos and save media to your device.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,9 @@
+{
+  "name": "campvibe-wallet-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Apple Wallet pass-signing and campground licensing backend for CampVibe",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
